@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T22:32:44+01:00",
+ "generated_at": "2026-11-30T09:13:11+01:00",
  "source": "financia-portefeuille-paper-50k.xlsx",
  "recalculated": true,
  "capital": 50000.0,
@@ -1059,9 +1059,9 @@
    "investi": 2500.0,
    "notes": "Clôture 239.20",
    "perf_depuis_achat": 0.040475999999999956,
-   "stop": 220.0,
+   "stop": 229.89,
    "stop_devise": "EUR",
-   "distance_stop": 0.08727272727272717
+   "distance_stop": 0.040497629300970006
   },
   {
    "ticker": "LDO.MI",
@@ -1076,9 +1076,9 @@
    "investi": 2500.0,
    "notes": "Clôture 52.18",
    "perf_depuis_achat": 0.05332399999999993,
-   "stop": 47.81,
+   "stop": 49.54,
    "stop_devise": "EUR",
-   "distance_stop": 0.09140347207697119
+   "distance_stop": 0.05329027048849411
   },
   {
    "ticker": "CASH",
@@ -1797,6 +1797,15 @@
    "prix": null,
    "montant": null,
    "motif": "Pas d'opération. Snapshot du 27 nov (cours de clôture réels). Stops non touchés (HO 239.20 > 220 ; LDO 52.18 > 47.81, à 9.14 % du stop)."
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "HO / LDO",
+   "action": "Stops remontés",
+   "qte": null,
+   "prix": null,
+   "montant": null,
+   "motif": "Stops remontés au prix d'achat sur décision de Jérôme : HO 220 → 229,89 €, LDO 47,81 → 49,54 € (proposition RiskGuard). Aucune opération."
   }
  ],
  "regles": [
