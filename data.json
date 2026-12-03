@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:32:51+01:00",
+ "generated_at": "2026-12-03T17:46:49+01:00",
  "source": "financia-portefeuille-paper-50k.xlsx",
  "recalculated": true,
  "capital": 50000.0,
@@ -1122,9 +1122,9 @@
    "investi": 2500.0,
    "notes": "Clôture 246.60",
    "perf_depuis_achat": 0.07266799999999995,
-   "stop": 229.89,
+   "stop": 236,
    "stop_devise": "EUR",
-   "distance_stop": 0.07268693723084962
+   "distance_stop": 0.04491525423728815
   },
   {
    "ticker": "LDO.MI",
@@ -1139,9 +1139,9 @@
    "investi": 2500.0,
    "notes": "Clôture 53.57",
    "perf_depuis_achat": 0.08138000000000001,
-   "stop": 49.54,
+   "stop": 51.2,
    "stop_devise": "EUR",
-   "distance_stop": 0.08134840532902698
+   "distance_stop": 0.04628906249999987
   },
   {
    "ticker": "CASH",
@@ -1896,6 +1896,15 @@
    "prix": null,
    "montant": null,
    "motif": "Pas d'opération. Snapshot du 2 déc (cours de clôture réels). Stops non touchés (HO 246.60 > 229.89, à 7.27 % du stop ; LDO 53.57 > 49.54, à 8.13 % du stop)."
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "HO / LDO",
+   "action": "Stops remontés",
+   "qte": null,
+   "prix": null,
+   "montant": null,
+   "motif": "Stops remontés sur décision de Jérôme (proposition TacticalEdge) : HO 229,89 → 236 €, LDO 49,54 → 51,20 €. Aucune opération."
   }
  ],
  "regles": [
