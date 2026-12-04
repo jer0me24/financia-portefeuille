@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:27:28+01:00",
+ "generated_at": "2026-12-04T09:50:21+01:00",
  "source": "financia-portefeuille-paper-50k.xlsx",
  "recalculated": true,
  "capital": 50000.0,
@@ -1143,9 +1143,9 @@
    "investi": 2500.0,
    "notes": "Clôture 258.70",
    "perf_depuis_achat": 0.12529999999999997,
-   "stop": 236,
+   "stop": 248,
    "stop_devise": "EUR",
-   "distance_stop": 0.096186440677966
+   "distance_stop": 0.04314516129032264
   },
   {
    "ticker": "LDO.MI",
@@ -1160,9 +1160,9 @@
    "investi": 2500.0,
    "notes": "Clôture 55.37",
    "perf_depuis_achat": 0.11771599999999993,
-   "stop": 51.2,
+   "stop": 52.6,
    "stop_devise": "EUR",
-   "distance_stop": 0.08144531249999987
+   "distance_stop": 0.05266159695817474
   },
   {
    "ticker": "CASH",
@@ -1935,6 +1935,24 @@
    "prix": null,
    "montant": null,
    "motif": "Pas d'opération. Snapshot du 3 déc (cours de clôture réels). Stops non touchés (HO 258.70 > 236 ; LDO 55.37 > 51.20, à 8.14 % du stop)."
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "HO.PA",
+   "action": "Vente",
+   "qte": 5.4373,
+   "prix": 260.0,
+   "montant": 1413.7,
+   "motif": "Vente paper de 50 % de Thales à 260 € (limite) sur décision de Jérôme, prise de profit. Limite atteinte : HO.PA plus haut du jour 263,70 €, cours 261,70 € (Yahoo Finance, tick 09:34 Europe/Paris, marché ouvert ; ouverture 257,10 €, plus bas 257,10 €). Vente 5,4373 titres sur 10,8746 (reste 5,4373) à 260 €. Produit 1 413,70 € basculé en cash, pas de réinvestissement. Prix de revient inchangé 229,8944 € ; taille coût HO 2 500 → 1 250 €. Stop de la ligne restante 248 €, cible 275 €. Gain 163,70 €. Cash ≈ 5 814,44 €."
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "HO / LDO",
+   "action": "Stops remontés",
+   "qte": null,
+   "prix": null,
+   "montant": null,
+   "motif": "Stop LDO remonté sur décision de Jérôme : 51,20 → 52,60 €. Stop HO de la ligne restante remonté 236 → 248 € et cible 260 → 275 € (après vente de 50 %). Aucune autre opération."
   }
  ],
  "regles": [
