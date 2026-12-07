@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:25:04+01:00",
+ "generated_at": "2026-12-07T10:05:30+01:00",
  "source": "financia-portefeuille-paper-50k.xlsx",
  "recalculated": true,
  "capital": 50000.0,
@@ -15,11 +15,11 @@
  "last": {
   "date": "2026-12-04",
   "total": 49289.17,
-  "cash": 5814.44,
+  "cash": 2814.44,
   "coeur": 39251.49,
   "coeur_pct": 0.796351206563227,
-  "tactique": 4223.24,
-  "tactique_pct": 0.0856829197975945,
+  "tactique": 7223.24,
+  "tactique_pct": 0.14654821738730842,
   "pnl_jour": -514.0,
   "pnl_jour_pct": -0.0103206281849127,
   "pnl_total": -710.83,
@@ -32,7 +32,7 @@
   "peak": 50718.98,
   "drawdown": -0.028190827181461597,
   "bench_pct": -0.01166339999999999,
-  "cash_pct": 0.11796587363917875
+  "cash_pct": 0.05710057604946483
  },
  "max_drawdown": -0.07682311434496525,
  "benchmark": {
@@ -948,11 +948,11 @@
   {
    "date": "2026-12-04",
    "total": 49289.17,
-   "cash": 5814.44,
+   "cash": 2814.44,
    "coeur": 39251.49,
    "coeur_pct": 0.796351206563227,
-   "tactique": 4223.24,
-   "tactique_pct": 0.0856829197975945,
+   "tactique": 7223.24,
+   "tactique_pct": 0.14654821738730842,
    "pnl_jour": -514.0,
    "pnl_jour_pct": -0.0103206281849127,
    "pnl_total": -710.83,
@@ -965,7 +965,7 @@
    "peak": 50718.98,
    "drawdown": -0.028190827181461597,
    "bench_pct": -0.01166339999999999,
-   "cash_pct": 0.11796587363917875
+   "cash_pct": 0.05710057604946483
   }
  ],
  "positions": [
@@ -1190,14 +1190,48 @@
    "nom": "Liquidités",
    "theme": null,
    "poche": "Cash",
-   "valeur": 5814.44,
-   "poids": 0.117965873639179,
+   "valeur": 2814.44,
+   "poids": 0.05710057604946483,
    "var_jour": null,
    "cours": null,
    "devise": null,
-   "investi": 5814.44,
-   "notes": "Cash 5814.44 €",
+   "investi": 2814.44,
+   "notes": "Cash 2814.44 € (achats du jour inclus, hors snapshot du 2026-12-04)",
    "perf_depuis_achat": 0.0
+  },
+  {
+   "ticker": "TTE.PA",
+   "nom": "TotalEnergies",
+   "theme": "Énergie",
+   "poche": "Tactique",
+   "valeur": 1500.0,
+   "poids": 0.030432648794856965,
+   "var_jour": null,
+   "cours": 81.45,
+   "devise": "EUR",
+   "investi": 1500.0,
+   "notes": "Achat du jour (pas encore dans le snapshot du 2026-12-04) ; valorisé au coût",
+   "perf_depuis_achat": 0.0,
+   "stop": 76.5,
+   "stop_devise": "EUR",
+   "distance_stop": 0.06470588235294117
+  },
+  {
+   "ticker": "ENR.DE",
+   "nom": "Siemens Energy",
+   "theme": "Énergie (bloc IA 50 %)",
+   "poche": "Tactique",
+   "valeur": 1500.0,
+   "poids": 0.030432648794856965,
+   "var_jour": null,
+   "cours": 128.4,
+   "devise": "EUR",
+   "investi": 1500.0,
+   "notes": "Achat du jour (pas encore dans le snapshot du 2026-12-04) ; valorisé au coût",
+   "perf_depuis_achat": 0.0,
+   "stop": 116.0,
+   "stop_devise": "EUR",
+   "distance_stop": 0.10689655172413803
   }
  ],
  "journal": [
@@ -1974,6 +2008,24 @@
    "prix": null,
    "montant": null,
    "motif": "Stop LDO remonté sur décision de Jérôme : 51,20 → 52,60 €. Stop HO de la ligne restante remonté 236 → 248 € et cible 260 → 275 € (après vente de 50 %). Aucune autre opération."
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "TTE.PA",
+   "action": "Achat",
+   "qte": 18.4162,
+   "prix": 81.45,
+   "montant": 1500.0,
+   "motif": "Achat paper TTE.PA sur décision de Jérôme, proposition TacticalEdge. Cours 81,45 € (Yahoo Finance TTE.PA, tick 09:48 Europe/Paris, marché ouvert ; ouverture 81,76 €, plus bas du jour 81,23 €) ≤ limite 81,80 € : exécuté au cours relevé. Qté 18,4162 ; taille 1 500 € ; prix de revient 81,45 €. Stop 76,50 € (clôture), cible 88 €. Pas de frais. Cash 5 814,44 → 4 314,44 €."
+  },
+  {
+   "date": "2026-12-07",
+   "ticker": "ENR.DE",
+   "action": "Achat",
+   "qte": 11.6822,
+   "prix": 128.4,
+   "montant": 1500.0,
+   "motif": "Achat paper ENR.DE sur décision de Jérôme, proposition TacticalEdge. Cours 128,40 € (Yahoo Finance ENR.DE, Xetra, tick 09:48 Europe/Paris, marché ouvert ; ouverture 128,50 €, plus bas du jour 128,10 €) ≤ limite 129,50 € : exécuté au cours relevé. Qté 11,6822 ; taille 1 500 € ; prix de revient 128,40 €. Stop 116 € (clôture), cible 146 €. Part IA 50 % (prudence). Pas de frais. Cash 4 314,44 → 2 814,44 €."
   }
  ],
  "regles": [
