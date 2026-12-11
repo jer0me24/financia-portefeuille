@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:30:49+01:00",
+ "generated_at": "2026-12-11T10:35:51+01:00",
  "source": "financia-portefeuille-paper-50k.xlsx",
  "recalculated": true,
  "capital": 50000.0,
@@ -1265,9 +1265,9 @@
    "investi": 1250.0,
    "notes": "Clôture 272.00",
    "perf_depuis_achat": 0.18315199999999998,
-   "stop": 248,
+   "stop": 255,
    "stop_devise": "EUR",
-   "distance_stop": 0.09677419354838701
+   "distance_stop": 0.06666666666666665
   },
   {
    "ticker": "LDO.MI",
@@ -1282,9 +1282,9 @@
    "investi": 2500.0,
    "notes": "Clôture 57.32",
    "perf_depuis_achat": 0.1570799999999999,
-   "stop": 52.6,
+   "stop": 54.0,
    "stop_devise": "EUR",
-   "distance_stop": 0.08973384030418252
+   "distance_stop": 0.06148148148148147
   },
   {
    "ticker": "ENR.DE",
@@ -2146,6 +2146,15 @@
    "prix": null,
    "montant": null,
    "motif": "Pas d'autre opération à la clôture. Snapshot du 10/12 (cours de clôture réels). Stops : TTE.PA 79.77 > 76.5 ; HO.PA 272.00 > 248 ; LDO.MI 57.32 > 52.6 ; ENR.DE 125.34 > 116."
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "HO / LDO",
+   "action": "Stops remontés",
+   "qte": null,
+   "prix": null,
+   "montant": null,
+   "motif": "Décision de Jérôme du 11 déc. 2026 : stop LDO 52,60 → 54,00 € (clôture) sur 50,4659 titres ; ordre conditionnel de vente de 50 % de LDO (25,2330 titres, reste 25,2329) à cours limité 57,00 €, valable jusqu'à exécution ou annulation. Ordre en attente : LDO.MI 55,77 € (Borsa Italiana, dernier échange 10:34:53 Paris), plus haut du jour 56,82 € < 57 €. Cible LDO 57 € tant que l'ordre n'est pas exécuté ; après la vente, stop 54 € et cible 61 € sur la moitié restante. Stop HO 248 → 255,00 € sur 5,4373 titres, cible 275 € inchangée. TTE (stop 76,50) et ENR (stop 116) inchangés. Aucune opération."
   }
  ],
  "regles": [
