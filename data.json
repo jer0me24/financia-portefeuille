@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:31:12+01:00",
+ "generated_at": "2026-12-14T09:57:27+01:00",
  "source": "financia-portefeuille-paper-50k.xlsx",
  "recalculated": true,
  "capital": 50000.0,
@@ -1269,9 +1269,9 @@
    "investi": 1250.0,
    "notes": "Clôture 273.50",
    "perf_depuis_achat": 0.18967999999999985,
-   "stop": 255,
+   "stop": 262,
    "stop_devise": "EUR",
-   "distance_stop": 0.0725490196078431
+   "distance_stop": 0.043893129770992356
   },
   {
    "ticker": "LDO.MI",
@@ -2177,6 +2177,15 @@
    "prix": null,
    "montant": null,
    "motif": "Pas d'autre opération à la clôture. Snapshot du 11/12 (cours de clôture réels). Stops : HO.PA 273.50 > 255 ; LDO.MI 56.86 > 54.00 ; ENR.DE 123.02 > 116 ; TTE.PA 76.13 < 76.5 (vendue). Ordre limite LDO 57 € non exécuté (plus haut du jour 56,94 €)."
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "HO.PA",
+   "action": "Stop remonté",
+   "qte": null,
+   "prix": null,
+   "montant": null,
+   "motif": "Décision de Jérôme du 14 déc. 2026 : HO.PA (Thales, 5,4373 titres) stop relevé de 255 à 262,00 € (jugé à la clôture), cible portée de 275 à 290 €. Aucune opération."
   }
  ],
  "regles": [
