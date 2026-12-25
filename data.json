@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:27:34+01:00",
+ "generated_at": "2026-12-25T22:33:42+01:00",
  "source": "financia-portefeuille-paper-50k.xlsx",
  "recalculated": true,
  "capital": 50000.0,
@@ -13,19 +13,19 @@
   "cash_min": 0.02
  },
  "last": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "total": 51032.45,
   "cash": 5654.75,
   "coeur": 40693.29,
   "coeur_pct": 0.79740028158554,
   "tactique": 4684.41,
   "tactique_pct": 0.091792771070172,
-  "pnl_jour": 166.83,
-  "pnl_jour_pct": 0.00327981847070772,
+  "pnl_jour": 0.0,
+  "pnl_jour_pct": 0.0,
   "pnl_total": 1032.45,
   "pnl_total_pct": 0.020649,
   "ia_pct": 0.4009,
-  "notes": "Cours de clôture réels du 24 déc (Yahoo Finance ; Europe 17h35, US 22h Paris). Point 0 = clôtures du 5 oct (prix réf. moyen pondéré) ; effet change USD/EUR ignoré. Lignes tactiques valorisées quantité × cours (HO.PA 5.4373 titres, LDO.MI 25.2329 titres, ENR.DE 11.6822 titres). Bloc IA 40.1 % (sous l'alerte 42 %). Stops tactiques non touchés (HO.PA 283.10 > 262 / LDO.MI 61.29 > 54 / ENR.DE 136.84 > 116). Cours manquants (veille reprise) : SXR8, VWCE, EXSA, IS3N, LDO.MI, ENR.DE. MSCI World +0.60 % depuis la clôture précédente (IWDA.AS 132.06).",
+  "notes": "Marchés fermés le 25 déc (Noël) : aucun cours de clôture du jour (Yahoo Finance). Cours de la veille repris pour toutes les lignes, sans valeur inventée. Point 0 = clôtures du 5 oct (prix réf. moyen pondéré) ; effet change USD/EUR ignoré. Lignes tactiques valorisées quantité × cours (HO.PA 5.4373 titres, LDO.MI 25.2329 titres, ENR.DE 11.6822 titres). Aucune opération. Bloc IA 40.1 % (dont 50 % de ENR ; sous l'alerte 42 %). Stops tactiques non touchés sur les derniers cours connus (HO.PA 283.10 > 262 / LDO.MI 61.29 > 54 / ENR.DE 136.84 > 116). Cours manquants (veille reprise) : SXR8, VWCE, EXSA, IS3N, MSFT, GOOGL, META, AMZN, AVGO, LLY, ASML, BRK.B, V, HO.PA, LDO.MI, ENR.DE. MSCI World : pas de clôture IWDA.AS ni EUNL.DE le 25 déc ; dernière clôture connue reprise (IWDA.AS 132.06 du 24 déc).",
   "bench_close": 132.06,
   "bench_base": 50335.42,
   "bench_gap_pts": 1.39,
@@ -1258,6 +1258,27 @@
    "bench_gap_pts": 1.39,
    "peak": 51032.45,
    "drawdown": 0.0,
+   "bench_pct": 0.006708399999999948
+  },
+  {
+   "date": "2026-12-25",
+   "total": 51032.45,
+   "cash": 5654.75,
+   "coeur": 40693.29,
+   "coeur_pct": 0.79740028158554,
+   "tactique": 4684.41,
+   "tactique_pct": 0.091792771070172,
+   "pnl_jour": 0.0,
+   "pnl_jour_pct": 0.0,
+   "pnl_total": 1032.45,
+   "pnl_total_pct": 0.020649,
+   "ia_pct": 0.4009,
+   "notes": "Marchés fermés le 25 déc (Noël) : aucun cours de clôture du jour (Yahoo Finance). Cours de la veille repris pour toutes les lignes, sans valeur inventée. Point 0 = clôtures du 5 oct (prix réf. moyen pondéré) ; effet change USD/EUR ignoré. Lignes tactiques valorisées quantité × cours (HO.PA 5.4373 titres, LDO.MI 25.2329 titres, ENR.DE 11.6822 titres). Aucune opération. Bloc IA 40.1 % (dont 50 % de ENR ; sous l'alerte 42 %). Stops tactiques non touchés sur les derniers cours connus (HO.PA 283.10 > 262 / LDO.MI 61.29 > 54 / ENR.DE 136.84 > 116). Cours manquants (veille reprise) : SXR8, VWCE, EXSA, IS3N, MSFT, GOOGL, META, AMZN, AVGO, LLY, ASML, BRK.B, V, HO.PA, LDO.MI, ENR.DE. MSCI World : pas de clôture IWDA.AS ni EUNL.DE le 25 déc ; dernière clôture connue reprise (IWDA.AS 132.06 du 24 déc).",
+   "bench_close": 132.06,
+   "bench_base": 50335.42,
+   "bench_gap_pts": 1.39,
+   "peak": 51032.45,
+   "drawdown": 0.0,
    "bench_pct": 0.006708399999999948,
    "cash_pct": 0.11080694734428781
   }
@@ -1274,7 +1295,7 @@
    "cours": 742.7,
    "devise": "EUR",
    "investi": 6150.0,
-   "notes": "Clôture 742.70 (cours manquant, veille reprise)",
+   "notes": "Clôture 742.70 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": -0.00379512195121956
   },
   {
@@ -1288,7 +1309,7 @@
    "cours": 170.36,
    "devise": "EUR",
    "investi": 5300.0,
-   "notes": "Clôture 170.36 (cours manquant, veille reprise)",
+   "notes": "Clôture 170.36 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": -0.008624528301886758
   },
   {
@@ -1302,7 +1323,7 @@
    "cours": 65.1,
    "devise": "EUR",
    "investi": 4300.0,
-   "notes": "Clôture 65.10 (cours manquant, veille reprise)",
+   "notes": "Clôture 65.10 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.032569767441860575
   },
   {
@@ -1316,7 +1337,7 @@
    "cours": 44.18,
    "devise": "EUR",
    "investi": 1650.0,
-   "notes": "Clôture 44.18 (cours manquant, veille reprise)",
+   "notes": "Clôture 44.18 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": -0.1089757575757575
   },
   {
@@ -1326,11 +1347,11 @@
    "poche": "Cœur",
    "valeur": 3510.7,
    "poids": 0.0687934833620569,
-   "var_jour": 0.0139501531909345,
+   "var_jour": 0.0,
    "cours": 466.63,
    "devise": "USD",
    "investi": 3950.0,
-   "notes": "Clôture 466.63",
+   "notes": "Clôture 466.63 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": -0.11121518987341772
   },
   {
@@ -1340,11 +1361,11 @@
    "poche": "Cœur",
    "valeur": 2958.94,
    "poids": 0.0579815391971187,
-   "var_jour": 0.0120585999585379,
+   "var_jour": 0.0,
    "cours": 292.91,
    "devise": "USD",
    "investi": 3500.0,
-   "notes": "Clôture 292.91",
+   "notes": "Clôture 292.91 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": -0.1545885714285714
   },
   {
@@ -1354,11 +1375,11 @@
    "poche": "Cœur",
    "valeur": 2483.12,
    "poids": 0.0486576678172418,
-   "var_jour": 0.00913423351866549,
+   "var_jour": 0.0,
    "cours": 736.89,
    "devise": "USD",
    "investi": 2500.0,
-   "notes": "Clôture 736.89",
+   "notes": "Clôture 736.89 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": -0.006752000000000091
   },
   {
@@ -1368,11 +1389,11 @@
    "poche": "Cœur",
    "valeur": 3171.05,
    "poids": 0.0621379142094883,
-   "var_jour": 0.00354999268042744,
+   "var_jour": 0.0,
    "cours": 274.21,
    "devise": "USD",
    "investi": 2900.0,
-   "notes": "Clôture 274.21",
+   "notes": "Clôture 274.21 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.09346551724137941
   },
   {
@@ -1382,11 +1403,11 @@
    "poche": "Cœur",
    "valeur": 2747.37,
    "poids": 0.0538357456873029,
-   "var_jour": -0.00317778055798823,
+   "var_jour": 0.0,
    "cours": 398.38,
    "devise": "USD",
    "investi": 2500.0,
-   "notes": "Clôture 398.38",
+   "notes": "Clôture 398.38 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.09894800000000004
   },
   {
@@ -1396,11 +1417,11 @@
    "poche": "Cœur",
    "valeur": 2684.03,
    "poids": 0.0525945746284962,
-   "var_jour": 0.0154826478487544,
+   "var_jour": 0.0,
    "cours": 1349.81,
    "devise": "USD",
    "investi": 2300.0,
-   "notes": "Clôture 1349.81",
+   "notes": "Clôture 1349.81 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.16696956521739148
   },
   {
@@ -1410,11 +1431,11 @@
    "poche": "Cœur",
    "valeur": 1353.96,
    "poids": 0.0265313540698124,
-   "var_jour": -0.0149962271338672,
+   "var_jour": 0.0,
    "cours": 1344.54,
    "devise": "USD",
    "investi": 1800.0,
-   "notes": "Clôture 1344.54",
+   "notes": "Clôture 1344.54 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": -0.24780000000000002
   },
   {
@@ -1424,11 +1445,11 @@
    "poche": "Cœur",
    "valeur": 2624.49,
    "poids": 0.0514278659950678,
-   "var_jour": 0.00413378429161981,
+   "var_jour": 0.0,
    "cours": 587.84,
    "devise": "USD",
    "investi": 2300.0,
-   "notes": "Clôture 587.84",
+   "notes": "Clôture 587.84 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.14108260869565203
   },
   {
@@ -1438,11 +1459,11 @@
    "poche": "Cœur",
    "valeur": 1868.44,
    "poids": 0.0366127826510387,
-   "var_jour": 0.0150875760050822,
+   "var_jour": 0.0,
    "cours": 447.41,
    "devise": "USD",
    "investi": 1600.0,
-   "notes": "Clôture 447.41",
+   "notes": "Clôture 447.41 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.167775
   },
   {
@@ -1452,11 +1473,11 @@
    "poche": "Tactique",
    "valeur": 1539.29,
    "poids": 0.0301629649370156,
-   "var_jour": -0.000353107344632675,
+   "var_jour": 0.0,
    "cours": 283.1,
    "devise": "EUR",
    "investi": 1250.0,
-   "notes": "Clôture 283.10",
+   "notes": "Clôture 283.10 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.23143199999999986,
    "stop": 262,
    "stop_devise": "EUR",
@@ -1473,7 +1494,7 @@
    "cours": 61.29,
    "devise": "EUR",
    "investi": 1250.0,
-   "notes": "Clôture 61.29 (cours manquant, veille reprise)",
+   "notes": "Clôture 61.29 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.2372160000000001,
    "stop": 54.0,
    "stop_devise": "EUR",
@@ -1490,7 +1511,7 @@
    "cours": 136.84,
    "devise": "EUR",
    "investi": 1500.0,
-   "notes": "Clôture 136.84 (cours manquant, veille reprise)",
+   "notes": "Clôture 136.84 (cours manquant, veille reprise ; marchés fermés le 25 déc)",
    "perf_depuis_achat": 0.0657333333333332,
    "stop": 116.0,
    "stop_devise": "EUR",
@@ -2465,6 +2486,15 @@
    "prix": null,
    "montant": null,
    "motif": "Pas d'autre opération à la clôture. Snapshot du 24/12 (cours de clôture réels). Stops : HO.PA 283.10 > 262 ; LDO.MI 61.29 > 54 ; ENR.DE 136.84 > 116."
+  },
+  {
+   "date": "2026-12-25",
+   "ticker": "—",
+   "action": "Aucune",
+   "qte": null,
+   "prix": null,
+   "montant": null,
+   "motif": "Aucune opération. Snapshot du 25/12 : marchés fermés (Noël), cours de la veille repris. Stops sur derniers cours connus : HO.PA 283.10 > 262 ; LDO.MI 61.29 > 54 ; ENR.DE 136.84 > 116. Aucun ordre en attente."
   }
  ],
  "regles": [
